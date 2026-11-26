@@ -1,4 +1,4 @@
-name: Build Geode Mod
+name: A 2.2091 Port Of The Geode Mod
 
 on:
   workflow_dispatch:
